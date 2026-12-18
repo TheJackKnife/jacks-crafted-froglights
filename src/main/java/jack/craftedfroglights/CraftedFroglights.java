@@ -13,7 +13,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RotatedPillarBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -52,7 +52,7 @@ public class CraftedFroglights implements ModInitializer {
 	private static Block block(String id, MapColor color) {
 		ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, id));
 		BlockBehaviour.Properties props = BlockBehaviour.Properties.of()
-				.mapColor(color).strength(0.3f).lightLevel(state -> 15).sound(SoundType.FROGLIGHT).setId(key);
+				.mapColor(color).strength(0.3f).lightLevel(state -> 15).sound(BlockSoundSets.FROGLIGHT).setId(key);
 		return Registry.register(BuiltInRegistries.BLOCK, key, new RotatedPillarBlock(props));
 	}
 

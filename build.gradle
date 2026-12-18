@@ -11,7 +11,7 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }
 
-// fabric.mod.json is shipped as-is (no ${version} expansion), exactly as in the 2026.12.02 jar.
+// fabric.mod.json is shipped as-is (no ${version} expansion), as in the 2026.12.02 jar.
 // Bump "version" there and mod_version in gradle.properties together.
 
 tasks.withType(JavaCompile).configureEach {
@@ -27,6 +27,6 @@ java {
 }
 
 jar {
-	// JacksCraftedFroglights-<version>-26.3.jar
-	archiveFileName = "JacksCraftedFroglights-${project.mod_version}-${project.minecraft_version}.jar"
+	// JacksCraftedFroglights-<version>-26.4.jar
+	archiveFileName = "JacksCraftedFroglights-${project.mod_version}-${project.mc_label}.jar"
 }

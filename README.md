@@ -1,6 +1,6 @@
 # Jack's Crafted Froglights
 
-A Fabric mod for Minecraft 26.3 (Java 25). Craft froglights from glowstone and dye, plus eight new froglight colours.
+A Fabric mod for Minecraft 26.4 and 26.4.1 (Java 25). The 26.3 source is on `main` up to commit 6e54014 (2026.12.02). Craft froglights from glowstone and dye, plus eight new froglight colours.
 
 Glowstone in the centre of a crafting table, one dye on each side (top, bottom, left, right):
 
@@ -24,12 +24,19 @@ Never change the mod id `craftedfroglights` or any block id. `blue_froglight` an
 
 - `src/main/java/jack/craftedfroglights/CraftedFroglights.java`: the only class (`ModInitializer`).
 - `src/main/resources/`: `fabric.mod.json`, `assets/`, `data/`.
-- Gradle project using Fabric Loom (`net.fabricmc.fabric-loom` 1.19.7, Gradle 9.8.2 wrapper, Minecraft 26.3 unobfuscated, Fabric Loader 0.20.1, Fabric API 0.170.0+26.3).
+- Gradle project using Fabric Loom (`net.fabricmc.fabric-loom` 1.19.7, Gradle 9.8.2 wrapper, Minecraft 26.4.1 unobfuscated, Fabric Loader 0.20.1, Fabric API 0.170.0+26.4.1). `gradle.properties` `mc_label` sets the jar name suffix.
 
 ## Building
 
-`./gradlew build` with JDK 25 (`gradlew.bat build` on Windows). The jar is `build/libs/JacksCraftedFroglights-<version>-26.3.jar`.
+`./gradlew build` with JDK 25 (`gradlew.bat build` on Windows). The jar is `build/libs/JacksCraftedFroglights-<version>-26.4.jar`.
 For a new version, bump `"version"` in `src/main/resources/fabric.mod.json` and `mod_version` in `gradle.properties` together (version scheme `YYYY.MM.DD`, then `.2`, `.3`… for more builds on the same day).
+
+## 26.4 port (2026.12.18)
+
+- One code change: 26.4 replaced `SoundType` with data-driven block sound sets, so `.sound(SoundType.FROGLIGHT)` became `.sound(BlockSoundSets.FROGLIGHT)` (a `ResourceKey<BlockSoundSet>` for `minecraft:froglight`), which is what vanilla `Blocks` uses for its froglights in 26.4 and 26.4.1.
+- `fabric.mod.json`: `"minecraft": ">=26.4 <26.5"` (same range as Jack's other 26.4 mods). Fabric API 0.170.0+26.4.1 lists 26.4 and 26.4.1.
+- The class compiled with javac 25 against the 26.4 and the 26.4.1 client jars gives identical bytes.
+- All data and asset files are unchanged: the vanilla froglight files they copy, `cube_column` models, a shaped recipe and recipe advancement are identical in 26.3, 26.4 and 26.4.1, and both vanilla tags the mod adds to (`blocks_motion_no_leaves`, `sulfur_cube_archetype/fast_flat`) still exist.
 
 ## Where this source came from
 

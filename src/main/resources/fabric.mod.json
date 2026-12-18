@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "craftedfroglights",
-  "version": "2026.12.02",
+  "version": "2026.12.18",
   "name": "Jack's Crafted Froglights",
   "description": "Craft frog lights from glowstone: glowstone in the centre with a dye on each side. Yellow makes Ochre, green makes Verdant and white makes Pearlescent. Eight new colours: blue makes Azure, red makes Crimson, cyan makes Teal, light blue makes Frost, purple makes Violet, orange makes Ember, lime makes Glow and magenta makes Orchid.",
   "authors": [
@@ -16,7 +16,7 @@
   },
   "depends": {
     "fabricloader": ">=0.15.0",
-    "minecraft": ">=26.3 <26.4",
+    "minecraft": ">=26.4 <26.5",
     "java": ">=25",
     "fabric-api": "*"
   }
