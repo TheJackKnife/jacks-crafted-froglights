@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "craftedfroglights:block/violet_froglight_top",
+    "side": "craftedfroglights:block/violet_froglight_side"
+  }
+}

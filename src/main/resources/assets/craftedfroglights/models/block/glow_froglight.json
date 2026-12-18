@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "craftedfroglights:block/glow_froglight_top",
+    "side": "craftedfroglights:block/glow_froglight_side"
+  }
+}

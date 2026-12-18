@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "craftedfroglights:block/glow_froglight"
+  }
+}

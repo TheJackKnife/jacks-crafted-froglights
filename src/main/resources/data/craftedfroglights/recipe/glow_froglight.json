@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "froglight",
+  "key": {
+    "D": "minecraft:lime_dye",
+    "G": "minecraft:glowstone"
+  },
+  "pattern": [
+    " D ",
+    "DGD",
+    " D "
+  ],
+  "result": {
+    "id": "craftedfroglights:glow_froglight"
+  }
+}

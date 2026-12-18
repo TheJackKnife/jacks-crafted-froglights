@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "craftedfroglights:blue_froglight",
+    "craftedfroglights:red_froglight",
+    "craftedfroglights:teal_froglight",
+    "craftedfroglights:frost_froglight",
+    "craftedfroglights:violet_froglight",
+    "craftedfroglights:ember_froglight",
+    "craftedfroglights:glow_froglight",
+    "craftedfroglights:orchid_froglight"
+  ]
+}
