@@ -1,6 +1,6 @@
 # Jack's Crafted Froglights
 
-A Fabric mod for Minecraft 26.4 and 26.4.1 (Java 25). The 26.3 source is on `main` up to commit 6e54014 (2026.12.02). Craft froglights from glowstone and dye, plus eight new froglight colours.
+A Fabric mod for Minecraft 26.4 and 26.4.1 (Java 25). This is the long-lived `26.4` branch; `main` holds the 26.3 source (2026.12.02). Craft froglights from glowstone and dye, plus eight new froglight colours.
 
 Glowstone in the centre of a crafting table, one dye on each side (top, bottom, left, right):
 
